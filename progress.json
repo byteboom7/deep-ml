@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:01:40.984Z",
+  "generated_at": "2026-12-03T07:09:47.738Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -65,6 +65,45 @@
       "last_pushed_at": "2026-12-03T07:01:39.599Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:81": {
+      "kind": "problem",
+      "id": "81",
+      "title": "Poisson Distribution Probability Calculator",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/81",
+      "path": "problems/0081-poisson-distribution-probability-calculator",
+      "first_solved_at": "2026-07-18T11:11:31.965Z",
+      "last_pushed_at": "2026-07-18T11:11:31.965Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:79": {
+      "kind": "problem",
+      "id": "79",
+      "title": "Binomial Distribution Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/79",
+      "path": "problems/0079-binomial-distribution-probability",
+      "first_solved_at": "2026-07-18T11:14:08.974Z",
+      "last_pushed_at": "2026-07-18T11:14:08.974Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:80": {
+      "kind": "problem",
+      "id": "80",
+      "title": "Normal Distribution PDF Calculator",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/80",
+      "path": "problems/0080-normal-distribution-pdf-calculator",
+      "first_solved_at": "2026-07-18T11:24:16.290Z",
+      "last_pushed_at": "2026-07-18T11:24:16.290Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }

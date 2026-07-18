@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 5 problems · 0 labs · 0 math · 0 intuition
+**8** solved · 8 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,7 +16,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build an MLP with nn.Sequential](https://www.deep-ml.com/problems/887) | easy | 2026-12-03 | [solution](problems/0887-build-an-mlp-with-nn-sequential) |
 | [Compute a Gradient with PyTorch Autograd](https://www.deep-ml.com/problems/884) | easy | 2026-12-03 | [solution](problems/0884-compute-a-gradient-with-pytorch-autograd) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-12-02 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
+| [Poisson Distribution Probability Calculator](https://www.deep-ml.com/problems/81) | easy | 2026-07-18 | [solution](problems/0081-poisson-distribution-probability-calculator) |
 | [Run One Training Step: Forward, Loss, Backward, Optimizer](https://www.deep-ml.com/problems/886) | easy | 2026-12-03 | [solution](problems/0886-run-one-training-step-forward-loss-backward-optimizer) |
+| [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-07-18 | [solution](problems/0079-binomial-distribution-probability) |
+| [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-07-18 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 
 ---
 
