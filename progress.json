@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:09:51.161Z",
+  "generated_at": "2026-12-03T07:09:53.885Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -115,6 +115,61 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-08-23T15:20:36.373Z",
       "last_pushed_at": "2026-08-23T15:20:36.373Z"
+    },
+    "math:34": {
+      "kind": "math",
+      "id": "34",
+      "title": "Least Squares and the Normal Equations",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/34",
+      "path": "math/0034-least-squares-and-the-normal-equations",
+      "first_solved_at": "2026-08-24T09:36:06.313Z",
+      "last_pushed_at": "2026-08-24T09:36:06.313Z"
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-08-24T09:36:37.636Z",
+      "last_pushed_at": "2026-08-24T09:36:37.636Z"
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-08-24T09:39:08.102Z",
+      "last_pushed_at": "2026-08-24T09:39:08.102Z"
+    },
+    "math:18": {
+      "kind": "math",
+      "id": "18",
+      "title": "Descriptive Statistics",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/18",
+      "path": "math/0018-descriptive-statistics",
+      "first_solved_at": "2026-08-24T09:56:33.398Z",
+      "last_pushed_at": "2026-08-24T09:56:33.398Z"
+    },
+    "math:33": {
+      "kind": "math",
+      "id": "33",
+      "title": "Expectation and Variance Algebra",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/33",
+      "path": "math/0033-expectation-and-variance-algebra",
+      "first_solved_at": "2026-08-24T10:02:05.216Z",
+      "last_pushed_at": "2026-08-24T10:02:05.216Z"
     }
   }
 }
