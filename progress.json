@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:09:59.540Z",
+  "generated_at": "2026-12-03T07:10:02.543Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -196,6 +196,69 @@
       "last_pushed_at": "2026-09-20T18:51:08.105Z",
       "language": "python",
       "lines": 25
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-11-05T14:18:57.960Z",
+      "last_pushed_at": "2026-11-05T14:18:57.960Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-11-05T17:23:59.873Z",
+      "last_pushed_at": "2026-11-05T17:23:59.873Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-11-05T17:34:16.887Z",
+      "last_pushed_at": "2026-11-05T17:34:16.887Z",
+      "language": "python",
+      "lines": 7
+    },
+    "math:14": {
+      "kind": "math",
+      "id": "14",
+      "title": "Orthogonality and Projections",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/14",
+      "path": "math/0014-orthogonality-and-projections",
+      "first_solved_at": "2026-11-05T17:36:18.315Z",
+      "last_pushed_at": "2026-11-05T17:36:18.315Z"
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2026-11-05T17:43:57.423Z",
+      "last_pushed_at": "2026-11-05T17:43:57.423Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
