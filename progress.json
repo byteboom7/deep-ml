@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:10:02.543Z",
+  "generated_at": "2026-12-03T07:10:05.896Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -259,6 +259,45 @@
       "last_pushed_at": "2026-11-05T17:43:57.423Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-11-08T07:58:23.851Z",
+      "last_pushed_at": "2026-11-08T07:58:23.851Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-11-08T08:04:57.992Z",
+      "last_pushed_at": "2026-11-08T08:04:57.992Z",
+      "language": "python",
+      "lines": 27
+    },
+    "problem:313": {
+      "kind": "problem",
+      "id": "313",
+      "title": "Numerical Gradient Checking",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/313",
+      "path": "problems/0313-numerical-gradient-checking",
+      "first_solved_at": "2026-11-08T08:21:41.365Z",
+      "last_pushed_at": "2026-11-08T08:21:41.365Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
