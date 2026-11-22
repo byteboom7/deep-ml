@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 13 problems · 0 labs · 7 math · 4 intuition
+**35** solved · 13 problems · 0 labs · 7 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -42,10 +42,21 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-11-22 | [solution](intuition/average-growth-average-growth) |
+| [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-11-22 | [solution](intuition/running-average-average-on-the-go) |
+| [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-11-22 | [solution](intuition/average-speed-average-speed) |
+| [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-11-22 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-11-22 | [solution](intuition/fair-share-fair-share) |
+| [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-11-22 | [solution](intuition/grade-calculator-grade-calculator) |
+| [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-11-22 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
+| [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-11-22 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-11-05 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-11-22 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
+| [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-22 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-11-05 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-11-05 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-11-08 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-11-22 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
 
