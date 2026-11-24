@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:10:12.393Z",
+  "generated_at": "2026-12-03T07:10:15.544Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -465,6 +465,141 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-11-23T17:23:42.841Z",
       "last_pushed_at": "2026-11-23T17:23:42.841Z"
+    },
+    "problem:69": {
+      "kind": "problem",
+      "id": "69",
+      "title": "Calculate R-squared for Regression Analysis",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/69",
+      "path": "problems/0069-calculate-r-squared-for-regression-analysis",
+      "first_solved_at": "2026-11-24T07:45:06.555Z",
+      "last_pushed_at": "2026-11-24T07:45:06.555Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:71": {
+      "kind": "problem",
+      "id": "71",
+      "title": "Calculate Root Mean Square Error (RMSE)",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/71",
+      "path": "problems/0071-calculate-root-mean-square-error-rmse",
+      "first_solved_at": "2026-11-24T07:52:59.195Z",
+      "last_pushed_at": "2026-11-24T07:52:59.195Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:86": {
+      "kind": "problem",
+      "id": "86",
+      "title": "Detect Overfitting or Underfitting",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/86",
+      "path": "problems/0086-detect-overfitting-or-underfitting",
+      "first_solved_at": "2026-11-24T07:54:12.691Z",
+      "last_pushed_at": "2026-11-24T07:54:12.691Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:shrink-toward-zero": {
+      "kind": "intuition",
+      "id": "shrink-toward-zero",
+      "title": "Shrink toward zero",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/shrink-toward-zero",
+      "path": "intuition/shrink-toward-zero-shrink-toward-zero",
+      "first_solved_at": "2026-11-24T08:03:46.349Z",
+      "last_pushed_at": "2026-11-24T08:03:46.349Z",
+      "language": "python",
+      "lines": 9
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2026-11-24T08:13:14.332Z",
+      "last_pushed_at": "2026-11-24T08:13:14.332Z"
+    },
+    "math:39": {
+      "kind": "math",
+      "id": "39",
+      "title": "Bias–Variance Decomposition",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/39",
+      "path": "math/0039-bias-variance-decomposition",
+      "first_solved_at": "2026-11-24T08:18:58.378Z",
+      "last_pushed_at": "2026-11-24T08:18:58.378Z"
+    },
+    "math:43": {
+      "kind": "math",
+      "id": "43",
+      "title": "Model Selection: CV, AIC, and BIC",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/43",
+      "path": "math/0043-model-selection-cv-aic-and-bic",
+      "first_solved_at": "2026-11-24T08:26:23.052Z",
+      "last_pushed_at": "2026-11-24T08:26:23.052Z"
+    },
+    "math:94": {
+      "kind": "math",
+      "id": "94",
+      "title": "Ridge vs Lasso: Constraint Geometry and Soft-Thresholding",
+      "difficulty": "hard",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/94",
+      "path": "math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding",
+      "first_solved_at": "2026-11-24T10:28:06.690Z",
+      "last_pushed_at": "2026-11-24T10:28:06.690Z"
+    },
+    "problem:43": {
+      "kind": "problem",
+      "id": "43",
+      "title": "Implement Ridge Regression Loss Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/43",
+      "path": "problems/0043-implement-ridge-regression-loss-function",
+      "first_solved_at": "2026-11-24T11:06:33.246Z",
+      "last_pushed_at": "2026-11-24T11:06:33.246Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:50": {
+      "kind": "problem",
+      "id": "50",
+      "title": "Implement Lasso Regression using ISTA",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/50",
+      "path": "problems/0050-implement-lasso-regression-using-ista",
+      "first_solved_at": "2026-11-24T11:26:44.179Z",
+      "last_pushed_at": "2026-11-24T11:26:44.179Z",
+      "language": "python",
+      "lines": 33
+    },
+    "problem:139": {
+      "kind": "problem",
+      "id": "139",
+      "title": "Elastic Net Regression via Gradient Descent",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/139",
+      "path": "problems/0139-elastic-net-regression-via-gradient-descent",
+      "first_solved_at": "2026-11-24T12:15:17.062Z",
+      "last_pushed_at": "2026-11-24T12:15:17.062Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
