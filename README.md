@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 19 problems · 0 labs · 12 math · 17 intuition
+**52** solved · 19 problems · 0 labs · 12 math · 21 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,11 +58,15 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-11-22 | [solution](intuition/average-speed-average-speed) |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-11-23 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-11-22 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
+| [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-11-25 | [solution](intuition/move-together-do-they-move-together) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-11-22 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-11-22 | [solution](intuition/grade-calculator-grade-calculator) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-11-22 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
+| [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-11-25 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-11-22 | [solution](intuition/how-spread-out-how-spread-out) |
+| [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-11-25 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-11-05 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-11-25 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-11-22 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-11-24 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-22 | [solution](intuition/the-billionaire-the-billionaire) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:10:15.544Z",
+  "generated_at": "2026-12-03T07:10:19.032Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -600,6 +600,58 @@
       "last_pushed_at": "2026-11-24T12:15:17.062Z",
       "language": "python",
       "lines": 27
+    },
+    "intuition:fair-price": {
+      "kind": "intuition",
+      "id": "fair-price",
+      "title": "Is the bet worth it?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/fair-price",
+      "path": "intuition/fair-price-is-the-bet-worth-it",
+      "first_solved_at": "2026-11-25T07:43:32.015Z",
+      "last_pushed_at": "2026-11-25T07:43:32.015Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:move-together": {
+      "kind": "intuition",
+      "id": "move-together",
+      "title": "Do they move together?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/move-together",
+      "path": "intuition/move-together-do-they-move-together",
+      "first_solved_at": "2026-11-25T09:55:01.664Z",
+      "last_pushed_at": "2026-11-25T09:55:01.664Z",
+      "language": "python",
+      "lines": 14
+    },
+    "intuition:how-sure": {
+      "kind": "intuition",
+      "id": "how-sure",
+      "title": "How sure is the average?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/how-sure",
+      "path": "intuition/how-sure-how-sure-is-the-average",
+      "first_solved_at": "2026-11-25T09:59:04.854Z",
+      "last_pushed_at": "2026-11-25T09:59:04.854Z",
+      "language": "python",
+      "lines": 4
+    },
+    "intuition:how-many-heads": {
+      "kind": "intuition",
+      "id": "how-many-heads",
+      "title": "How many heads?",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/how-many-heads",
+      "path": "intuition/how-many-heads-how-many-heads",
+      "first_solved_at": "2026-11-25T10:21:08.131Z",
+      "last_pushed_at": "2026-11-25T10:21:08.131Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
