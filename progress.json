@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:10:19.032Z",
+  "generated_at": "2026-12-03T07:10:21.919Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -652,6 +652,80 @@
       "last_pushed_at": "2026-11-25T10:21:08.131Z",
       "language": "python",
       "lines": 8
+    },
+    "math:3": {
+      "kind": "math",
+      "id": "3",
+      "title": "Neural Network Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/3",
+      "path": "math/0003-neural-network-derivatives",
+      "first_solved_at": "2026-11-26T10:46:54.396Z",
+      "last_pushed_at": "2026-11-26T10:46:54.396Z"
+    },
+    "intuition:stacking-straight-lines": {
+      "kind": "intuition",
+      "id": "stacking-straight-lines",
+      "title": "Stacking straight lines",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/stacking-straight-lines",
+      "path": "intuition/stacking-straight-lines-stacking-straight-lines",
+      "first_solved_at": "2026-11-26T12:44:02.273Z",
+      "last_pushed_at": "2026-11-26T12:44:02.273Z",
+      "language": "python",
+      "lines": 3
+    },
+    "math:4": {
+      "kind": "math",
+      "id": "4",
+      "title": "Backpropagation and the Chain Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/4",
+      "path": "math/0004-backpropagation-and-the-chain-rule",
+      "first_solved_at": "2026-11-26T13:02:00.551Z",
+      "last_pushed_at": "2026-11-26T13:02:00.551Z"
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-11-26T13:18:51.951Z",
+      "last_pushed_at": "2026-11-26T13:18:51.951Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-11-26T13:19:24.419Z",
+      "last_pushed_at": "2026-11-26T13:19:24.419Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:217": {
+      "kind": "problem",
+      "id": "217",
+      "title": "Derivatives of Activation Functions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/217",
+      "path": "problems/0217-derivatives-of-activation-functions",
+      "first_solved_at": "2026-11-26T13:25:58.886Z",
+      "last_pushed_at": "2026-11-26T13:25:58.886Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
