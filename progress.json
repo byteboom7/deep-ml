@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:10:24.992Z",
+  "generated_at": "2026-12-03T07:11:20.339Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -765,6 +765,17 @@
       "last_pushed_at": "2026-11-27T13:45:10.355Z",
       "language": "python",
       "lines": 10
+    },
+    "math:131": {
+      "kind": "math",
+      "id": "131",
+      "title": "Variance Preservation and He/Glorot Scaling",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/131",
+      "path": "math/0131-variance-preservation-and-he-glorot-scaling",
+      "first_solved_at": "2026-12-01T10:24:04.255Z",
+      "last_pushed_at": "2026-12-01T10:24:04.255Z"
     }
   }
 }
