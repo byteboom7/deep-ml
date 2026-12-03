@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:00:22.693Z",
+  "generated_at": "2026-12-03T07:01:40.984Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -50,6 +50,19 @@
       "path": "problems/0884-compute-a-gradient-with-pytorch-autograd",
       "first_solved_at": "2026-12-03T06:59:21.724Z",
       "last_pushed_at": "2026-12-03T06:59:21.724Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:887": {
+      "kind": "problem",
+      "id": "887",
+      "title": "Build an MLP with nn.Sequential",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/887",
+      "path": "problems/0887-build-an-mlp-with-nn-sequential",
+      "first_solved_at": "2026-12-03T07:01:39.599Z",
+      "last_pushed_at": "2026-12-03T07:01:39.599Z",
       "language": "python",
       "lines": 9
     }
