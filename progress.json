@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:15:37.940Z",
+  "generated_at": "2026-12-05T16:08:02.301Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -815,6 +815,19 @@
       "last_pushed_at": "2026-12-03T10:15:35.213Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:889": {
+      "kind": "problem",
+      "id": "889",
+      "title": "Create a Float Tensor with Tinygrad",
+      "difficulty": "easy",
+      "category": "Tinygrad",
+      "url": "https://www.deep-ml.com/problems/889",
+      "path": "problems/0889-create-a-float-tensor-with-tinygrad",
+      "first_solved_at": "2026-12-05T16:08:00.850Z",
+      "last_pushed_at": "2026-12-05T16:08:00.850Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
