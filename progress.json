@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:45:11.181Z",
+  "generated_at": "2026-12-07T10:58:12.588Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -841,6 +841,19 @@
       "last_pushed_at": "2026-12-07T10:45:10.406Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:1328": {
+      "kind": "problem",
+      "id": "1328",
+      "title": "Vectorizing with jax.vmap",
+      "difficulty": "medium",
+      "category": "Jax",
+      "url": "https://www.deep-ml.com/problems/1328",
+      "path": "problems/1328-vectorizing-with-jax-vmap",
+      "first_solved_at": "2026-12-07T10:58:11.616Z",
+      "last_pushed_at": "2026-12-07T10:58:11.616Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
